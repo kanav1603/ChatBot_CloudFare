@@ -2,7 +2,6 @@
 
 A sleek, real-time AI chat assistant running entirely on the edge. Built with **Cloudflare Workers** and powered by **Meta's Llama 3 (8B)**, Nexus AI delivers fast, context-aware conversations with a clean, modern interface.
 
-🔗 **Live Demo:** [ai-chat-assistant.pratham0925-6c3.workers.dev](https://ai-chat-assistant.pratham0925-6c3.workers.dev)
 
 ---
 
